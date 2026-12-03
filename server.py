@@ -416,7 +416,7 @@ def _install_qureo():
         if hasattr(solver_class, "_store_key"):
             solver_class._store_key = safe_save_key
         solver_class._save_answers = no_op
-        solver_class.login = _make_fast_login(module, solver_class.login)
+       # solver_class.login = _make_fast_login(module, solver_class.login)
 
         module.PROGRESS = _qureo_progress
         module.SHOULD_STOP = _is_stopped
